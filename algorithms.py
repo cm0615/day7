@@ -24,7 +24,7 @@ def bubble_sort(numbers):
     for end in range(len(result) - 1, 0, -1):
         swapped = False
         for i in range(end):
-            if result[i] < result[i + 1]:
+            if result[i] > result[i + 1]:
                 result[i], result[i + 1] = result[i + 1], result[i]
                 swapped = True
         if not swapped:  # 교환이 없었다면 이미 정렬된 상태
